@@ -71,7 +71,7 @@ I'm a **DevOps Engineer** with deep expertise in **Microsoft Azure** and **Cloud
 - Automated testing, scanning, and deployment
 
 ✅ **Infrastructure as Code (IaC)**
-- Terraform and Bicep for infrastructure provisioning
+- Terraform for infrastructure provisioning
 - ARM templates for Azure resource deployment
 - Environment consistency and disaster recovery
 
